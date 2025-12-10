@@ -1,0 +1,33 @@
+# 测试和调试文件
+test.html
+api-test.html
+api-key-diagnostic.html
+task-helper.html
+fix-storage.html
+debug-helper.html
+
+# 文档文件夹
+ai-docs/
+
+# 日志文件
+*.log
+logs/
+
+# 临时文件
+*.tmp
+*.temp
+
+# 系统文件
+.DS_Store
+Thumbs.db
+
+# 编辑器文件
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# 备份文件
+*.bak
+*.backup
